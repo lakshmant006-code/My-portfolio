@@ -58,34 +58,6 @@ const QuizAICaseStudy = () => {
   const seeNextGridRef = useRef(null);
   const seeNextCardsRefs = useRef([]);
 
-  const metrics = useMemo(
-    () => [
-      {
-        value: 24,
-        prefix: "15-",
-        suffix: "",
-        elementRef: metricRefs,
-        index: 0,
-      },
-      {
-        value: 100,
-        prefix: "",
-        suffix: "%",
-        elementRef: metricRefs,
-        index: 1,
-      },
-      {
-        value: 30,
-        prefix: "",
-        suffix: "%",
-        elementRef: metricRefs,
-        index: 2,
-      },
-    ],
-    [],
-  );
-
-  useCountupAnimation(impactSectionRef, metrics);
 
   // Use card unfurling hook for See Next section
   useCardUnfurling({
@@ -320,45 +292,20 @@ const QuizAICaseStudy = () => {
           </div>
 
           <div className="quizai-context-impact" ref={impactSectionRef}>
-            <div className="quizai-impact-metrics">
-              <div
-                className="quizai-impact-metric"
-                ref={(el) => (contextImpactMetricsRefs.current[0] = el)}
-              >
-                <div
-                  className="quizai-impact-value"
-                  ref={(el) => (metricRefs.current[0] = el)}
-                >
-                  15–24
-                </div>
-                <div className="quizai-impact-label">TARGET AGE GROUP</div>
-              </div>
-              <div
-                className="quizai-impact-metric"
-                ref={(el) => (contextImpactMetricsRefs.current[1] = el)}
-              >
-                <div
-                  className="quizai-impact-value"
-                  ref={(el) => (metricRefs.current[1] = el)}
-                >
-                  100%
-                </div>
-                <div className="quizai-impact-label">TASK COMPLETION RATE</div>
-              </div>
-              <div
-                className="quizai-impact-metric"
-                ref={(el) => (contextImpactMetricsRefs.current[2] = el)}
-              >
-                <div
-                  className="quizai-impact-value"
-                  ref={(el) => (metricRefs.current[2] = el)}
-                >
-                  30%
-                </div>
-                <div className="quizai-impact-label">
-                  REDUCTION IN STUDY PREP TIME
-                </div>
-              </div>
+            <div
+              className="quizai-production-status"
+              ref={(el) => (contextImpactMetricsRefs.current[0] = el)}
+            >
+              <span className="quizai-production-status-badge">
+                <span
+                  className="quizai-production-status-dot"
+                  aria-hidden="true"
+                />
+                RESULTS
+              </span>
+              <p className="quizai-production-status-text">
+                Still in production and will be launching soon.
+              </p>
             </div>
           </div>
 
