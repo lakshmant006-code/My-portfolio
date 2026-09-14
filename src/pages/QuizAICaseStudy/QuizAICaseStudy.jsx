@@ -312,10 +312,15 @@ const QuizAICaseStudy = () => {
                   className="quizai-production-status-dot"
                   aria-hidden="true"
                 />
-                RESULTS
+                MOVING FORWARD
               </span>
               <p className="quizai-production-status-text">
-                Still in production and will be launching soon.
+                Rather than stop at a tool for uploading notes, I'm moving
+                forward and building Quizzy into a full application around the
+                testing effect. The point is to help people remember faster:
+                you set your own intervals, Quizzy asks you questions on its
+                own and surfaces your flashcards, and you review right after
+                you answer, while the recall is still fresh.
               </p>
             </div>
           </div>
