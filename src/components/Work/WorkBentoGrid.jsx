@@ -300,7 +300,9 @@ const WorkBentoGrid = ({
 
   return (
     <div ref={containerRef} className={gridClassName} aria-label="Case studies">
-      <CursorPill isHovering={isHovering} text="View case study" />
+      {!compactLayout ? (
+        <CursorPill isHovering={isHovering} text="View case study" />
+      ) : null}
       {workProjects.map((project) => (
         <WorkCard
           key={project.id}
