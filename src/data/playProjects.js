@@ -76,4 +76,16 @@ export const playProjects = [
       },
     ],
   },
+  {
+    id: "promove",
+    size: "short",
+    theme: "white",
+    tags: ["SVSD Hackathon", "Procreate Concept"],
+    category: "digital",
+    media: {
+      video: "/projects/promove/promove.mp4",
+      poster: "/projects/promove/poster.jpg",
+    },
+    actions: [],
+  },
 ];
